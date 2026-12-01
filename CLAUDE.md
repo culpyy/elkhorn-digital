@@ -34,9 +34,9 @@ service, not a scaling agency.
 **No em dashes.** Anywhere in site copy.
 
 **`legal/*.pdf` are signed-against contract versions: never edit, regenerate, or rewrite one.**
-Each Order Form links to its exact dated PDF. Current = `msa-2026-11-04.pdf` + `fee-schedule-2026-11-04.pdf`
-(final per Braeden 2026-11-07: the attorney-reviewed 10-14 terms with only the pay-in-full option
-removed). 2AC Guns signed under `msa-2026-10-14.pdf`, so those stay at their links forever. A terms
+Each Order Form links to its exact dated PDF. Current = `msa-2026-12-01.pdf` + `fee-schedule-2026-12-01.pdf`
+(published 2026-12-01: adds MSA 1.8 Launch window + Feature Requests, $125/h). Earlier:
+`msa-2026-11-04.pdf` (the attorney-reviewed 10-14 terms with only the pay-in-full option removed). 2AC Guns signed under `msa-2026-10-14.pdf`, so those stay at their links forever. A terms
 change is a new dated PDF, published before any Order Form that points to it is sent.
 
 **Design bar: real imagery and editorial layout.** No icon-and-card grids, no cutesy badges, no

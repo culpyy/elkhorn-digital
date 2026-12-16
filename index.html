@@ -151,13 +151,8 @@
   <section class="pricing" id="pricing">
     <div class="price-head">
     <div class="sec-head sec-left">
-      <h2>Simple pricing. Two ways to pay.</h2>
-      <p>Same site and same tools either way. The only difference is how you pay for building it.</p>
-    </div>
-
-    <div class="toggle" role="radiogroup" aria-label="How you'd like to pay">
-      <button type="button" role="radio" aria-checked="true" data-pay="low">Low start</button>
-      <button type="button" role="radio" aria-checked="false" data-pay="full">Pay in full</button>
+      <h2>Simple pricing. One way to pay.</h2>
+      <p>A small fee to start, with the rest of your custom build spread into your monthly.</p>
     </div>
     </div>
 
@@ -165,9 +160,9 @@
       <article class="plan">
         <h3>Starter</h3>
         <p class="who">A great-looking site that's easy to keep current.</p>
-        <p class="price"><span class="p-up" data-low="$199" data-full="$549">$199</span> <span class="p-lbl" data-low="to start" data-full="to build">to start</span></p>
-        <p class="price-mo"><span data-low="$89" data-full="$59">$89</span>/month</p>
-        <p class="term" data-low="12-month minimum, until the build is paid off" data-full="No minimum">12-month minimum, until the build is paid off</p>
+        <p class="price"><span class="p-up">$199</span> <span class="p-lbl">to start</span></p>
+        <p class="price-mo"><span>$89</span>/month</p>
+        <p class="term">Includes a custom site build (a $549 value). It's paid off over your first 12 monthly payments.</p>
         <ul>
           <li>Your own custom look, on your domain</li>
           <li>Your logo, photos, colors and words</li>
@@ -181,9 +176,9 @@
       <article class="plan plan-pro">
                 <h3>Pro</h3>
         <p class="who">Everything in Starter, plus the tools that run the shop. It&rsquo;s where I&rsquo;d start most shops.</p>
-        <p class="price"><span class="p-up" data-low="$499" data-full="$1,499">$499</span> <span class="p-lbl" data-low="to start" data-full="to build">to start</span></p>
-        <p class="price-mo"><span data-low="$179" data-full="$129">$179</span>/month</p>
-        <p class="term" data-low="20-month minimum, until the build is paid off" data-full="No minimum">20-month minimum, until the build is paid off</p>
+        <p class="price"><span class="p-up">$499</span> <span class="p-lbl">to start</span></p>
+        <p class="price-mo"><span>$179</span>/month</p>
+        <p class="term">Includes a custom site build (a $1,499 value). It's paid off over your first 20 monthly payments.</p>
         <ul>
           <li>Build tracking with codes for every job</li>
           <li>Live in-shop board and build gallery</li>
@@ -198,9 +193,9 @@
       <article class="plan">
         <h3>Elite</h3>
         <p class="who">Everything in Pro, plus selling online.</p>
-        <p class="price"><span class="p-up" data-low="$799" data-full="$2,999">$799</span> <span class="p-lbl" data-low="to start" data-full="to build">to start</span></p>
-        <p class="price-mo"><span data-low="$329" data-full="$249">$329</span>/month</p>
-        <p class="term" data-low="28-month minimum, until the build is paid off" data-full="No minimum">28-month minimum, until the build is paid off</p>
+        <p class="price"><span class="p-up">$799</span> <span class="p-lbl">to start</span></p>
+        <p class="price-mo"><span>$329</span>/month</p>
+        <p class="term">Includes a custom site build (a $2,999 value). It's paid off over your first 28 monthly payments.</p>
         <ul>
           <li>Online store with checkout</li>
           <li>Your distributors' catalog on your site</li>
@@ -209,8 +204,7 @@
       </article>
     </div>
     <div class="ways">
-      <p><strong>Low start.</strong> A small start fee, with the rest of the build spread into your monthly. Stay until the build is paid off: 12 months on Starter, 20 on Pro, 28 on Elite. Leave sooner and you just pay what's left of the build, plus your monthly through the 30-day notice.</p>
-      <p><strong>Pay in full.</strong> Pay for the build up front and your monthly is lower from day one. No minimum, leave any time with 30 days' notice. The lower monthly makes up the difference in about a year on Starter, 20 months on Pro and 28 on Elite.</p>
+      <p><strong>How the build is paid.</strong> The rest of your build is spread over your monthly payments: 12 on Starter, 20 on Pro, 28 on Elite. After that you go month to month at the same monthly fee. Leave sooner and you owe only the unpaid part of the build, plus your monthly through the 30-day notice. You never owe the remaining monthly payments.</p>
     </div>
     <p class="fine">Monthly billing starts when your site goes live, not before. Content changes are included on every plan. Full terms are on the <a href="terms.html">terms page</a>.</p>
   </section>
@@ -280,14 +274,6 @@
   var hdr = document.querySelector(".site-header");
   function onScroll() { hdr.classList.toggle("scrolled", scrollY > 8); }
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
-
-  // Pricing: low start / pay in full
-  var btns = document.querySelectorAll('.toggle button');
-  function setPay(mode) {
-    btns.forEach(function (b) { b.setAttribute('aria-checked', String(b.getAttribute('data-pay') === mode)); });
-    document.querySelectorAll('.pricing [data-low]').forEach(function (el) { el.textContent = el.getAttribute('data-' + mode); });
-  }
-  btns.forEach(function (b) { b.addEventListener('click', function () { setPay(b.getAttribute('data-pay')); }); });
 
   // Quote form, straight to my inbox via FormSubmit
   var TO = 'braeden.culp@elkhorndigital.com';
